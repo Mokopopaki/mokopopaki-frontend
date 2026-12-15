@@ -1,5 +1,18 @@
+# Frameworks
+.next
+next-env.d.ts
+
+# Private
 .env
 *.pem
+*.key
+*.crt
+*.csr
+
+# Build
 package-lock.json
 /node_modules
 /dist
+
+# Misc
+.vscode
