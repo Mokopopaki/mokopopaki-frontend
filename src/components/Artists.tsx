@@ -2,12 +2,13 @@
 
 export default function Artists() {
     return (
-        <div style={{display: "flex", flexDirection: "column"}}>
+        <div style={{display: "flex", flexDirection: "column", height: "18vh"}}>
             <div style={{
                     display: "flex", 
                     flexDirection: "row",
                     width: "100%",
-                    justifyContent: "space-between"
+                    justifyContent: "space-between",
+                    height: "4vh"
                 }}>
                 <p>A.A.M. Bos </p>
                 <p>Andrew Barber </p>
@@ -23,7 +24,7 @@ export default function Artists() {
                 <p>Yllwbro</p>
             </div>
             <div>
-                <p>{"< < <"}</p>
+                <p style={{margin: "0px"}}>{"< < <"}</p>
             </div>
         </div>
     )
