@@ -1,0 +1,44 @@
+body { 
+    color: white;
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+}
+
+.horizontal {
+    display: flex;
+    flex-direction: row;
+}
+
+.vertical {
+    display: flex;
+    flex-direction: column;
+}
+
+.homeContent {
+    margin-top: 2em;
+    height: 85vh;
+}
+
+.title {
+    font-size: 16px;
+    margin-left: 2em;
+}
+
+.navigator {
+    text-align: end;
+    margin-right: 3em;
+    width: 30vw;
+    font-size: 16px;
+}
+
+.plainLink {
+    color: white !important;
+    text-decoration-line: none;
+}
+
+.sidescroller {
+    width: 100vw;
+    height: 4vh;
+    justify-content: space-between;
+}

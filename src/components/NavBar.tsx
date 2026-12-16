@@ -3,37 +3,30 @@ import Link from "next/link"
 
 export default function NavBar() {
     return (
-        <div style={{
-            display: "flex", 
-            flexDirection: "column",
-            textAlign: "end",
-            marginRight: "4em",
-            width: "30vw",
-            fontSize: "16px"
-        }}>
+        <div className="vertical navigator">
             <div>
                 <p>Archive</p>
-                <Link href={"mailto:umere@mokopopaki.co.nz"} style={{textDecorationLine: "none", color: "white"}}>
+                <Link href={"mailto:umere@mokopopaki.co.nz"} className="plainLink">
                     <p>Contact</p>
                 </Link>
-                <Link href={"/pages/exhibitions"} style={{textDecorationLine: "none", color: "white"}}>
+                <Link href={"/pages/exhibitions"} className="plainLink">
                     <p>Exhibitions</p>
                 </Link>
-                <Link href={"https://www.instagram.com/mokopopaki"} style={{textDecorationLine: "none", color: "white"}}>
+                <Link href={"https://www.instagram.com/mokopopaki"} className="plainLink">
                     <p>Instagram</p>
                 </Link>
-                <Link href={"/pages/press"} style={{textDecorationLine: "none", color: "white"}}>
+                <Link href={"/pages/press"} className="plainLink">
                     <p>Press</p>
                 </Link>
-                <Link href={"/pages/printed-matter"} style={{textDecorationLine: "none", color: "white"}}>
+                <Link href={"/pages/printed-matter"} className="plainLink">
                     <p>Printed Matter</p>
                 </Link>
-                <Link href={"/pages/subscribe"} style={{textDecorationLine: "none", color: "white"}}>
+                <Link href={"/pages/subscribe"} className="plainLink">
                     <p>Subscribe</p>
                 </Link>
                 <p>William Austin</p>
             </div>
-            <Link href={"/pages/imprint"} style={{textDecorationLine: "none", color: "white", marginTop: "3vh"}}>
+            <Link href={"/pages/imprint"} className="plainLink" style={{marginTop: "3vh", fontSize: "14px"}}>
               <p>Imprint</p>
             </Link>
         </div>

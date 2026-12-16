@@ -1,7 +1,6 @@
 import type { Metadata } from "next"
 
-// import '../../public/output.css'
-// import DataProvider from "@/components/Provider"
+import '../../public/main.css'
 
 export const metadata: Metadata = {
   title: "Mokopōpaki",
@@ -21,7 +20,7 @@ export default async function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" />
         <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"></link> */}
       </head>
-      <body style={{color: "white", backgroundColor: "black", height: "100vh"}}>
+      <body>
           {children}
       </body>
     </html>
