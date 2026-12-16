@@ -5,7 +5,9 @@ export default function NavBar() {
     return (
         <div className="vertical navigator">
             <div>
-                <p>Archive</p>
+                <Link href={"https://www.contemporaryartlibrary.org/venue/mokopopaki-10539"} className="plainLink">
+                    <p>Archive</p>
+                </Link>
                 <Link href={"mailto:umere@mokopopaki.co.nz"} className="plainLink">
                     <p>Contact</p>
                 </Link>
@@ -24,7 +26,9 @@ export default function NavBar() {
                 <Link href={"/pages/subscribe"} className="plainLink">
                     <p>Subscribe</p>
                 </Link>
-                <p>William Austin</p>
+                <Link href={"https://williamaustin.gallery/artists/mokopopaki"} className="plainLink">
+                    <p>William Austin</p>
+                </Link>
             </div>
             <Link href={"/pages/imprint"} className="plainLink" style={{marginTop: "3vh", fontSize: "14px"}}>
               <p>Imprint</p>
