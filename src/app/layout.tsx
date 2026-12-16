@@ -21,7 +21,7 @@ export default async function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" />
         <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"></link> */}
       </head>
-      <body>
+      <body style={{color: "white", backgroundColor: "black", height: "100vh"}}>
           {children}
       </body>
     </html>
