@@ -8,7 +8,7 @@ export default function Home() {
     <div className="vertical">
         <div id="home-container" className="horizontal">
             <div style={{width: "70vw"}}>
-              <h2 className="text-big" style={{marginLeft: "2em"}}>Mokopōpaki</h2>
+              <p className="text-big" style={{marginLeft: "2em"}}>Mokopōpaki</p>
             </div>
             <NavBar />
         </div>

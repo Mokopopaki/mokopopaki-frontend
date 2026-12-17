@@ -29,7 +29,7 @@ export default function Exhibitions() {
         <div style={{margin: "2em"}}>
             <PageLabel />
             {exhibitionHistory.map((exhibitions: Array<ExhibtionText>, i: number) => (
-                <div className="vertical" style={{overflowY: "hidden"}} key={i}>
+                <div className="vertical text-big" style={{overflowY: "hidden"}} key={i}>
                     <p style={{marginLeft: "3em"}}>{exhibitions[0].year}</p>
                     {exhibitions.map((exhibition: ExhibtionText, j: number) => (
                         <Exhibition 

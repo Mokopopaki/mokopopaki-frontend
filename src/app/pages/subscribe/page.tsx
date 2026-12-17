@@ -10,7 +10,7 @@ export default function Subscribe() {
     }
 
     return (
-        <div id="subscription-form">
+        <div id="subscription-form" className="text-big">
             <form className="vertical" style={{width: "20vw"}} onSubmit={handleSubmit}>
                 <div className="horizontal">
                     <label htmlFor="email">Email:</label>
