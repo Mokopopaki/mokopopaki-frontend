@@ -1,6 +1,6 @@
 "use client"
 
-type ExhibtionText = {
+export type ExhibtionText = {
     year: string,
     artists: string,
     title: string,

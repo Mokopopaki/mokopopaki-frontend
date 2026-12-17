@@ -1,9 +1,44 @@
 "use client"
 
+import Publication, { PublicationText } from "@/components/Publication"
 import PageLabel from "@/components/PageLabel"
 
+const dummyData: Array<PublicationText> = [
+    {year: "2019", authors: "Heather McPherson et al", title: "This Joyous Chaotic Place: He Waiata Tangi-a-Tahu", location: "Auckland: Mokopopaki & Spiral", properties: "84 pages: colour illustrations: 21cm"},
+    {year: "2018", authors: "Roman Mitch", title: "Girls! Hit Your Hallelijah", location: "Auckland: Mokopopaki", properties: "18 pages: illustrations: 21cm"},
+    {year: "2018", authors: "Ursula Christel", title: "Mother Love: He Oha na Te Whaea", location: "Auckland: Mokopopaki", properties: "14 pages: illustrations: 21cm"},
+    {year: "2017", authors: "John Hodgson", title: "Kirikopuni", location: "Auckland: Mokopopaki", properties: "10 pages: illustrations: 21cm"}
+]
+
 export default function PrintedMatter() {
+    //  Extract and deduplicate showing the most recent first
+    const years: Array<string> = [...new Set(dummyData.map((publication) => publication.year))]
+
+    //  Sort exhibitions by year
+    let publicationHistory: Array<Array<PublicationText>> = []
+    years.map((year) => {
+        const retrospective = dummyData.filter((publication) => publication.year == year)
+        publicationHistory.push(retrospective)
+    })
+
     return(
-        <PageLabel />
+        <div style={{margin: "2em"}}>
+            <PageLabel />
+            {publicationHistory.map((publications: Array<PublicationText>, i: number) => (
+                <div className="vertical" style={{overflowY: "hidden"}} key={i}>
+                    <p style={{marginLeft: "3em"}}>{publications[0].year}</p>
+                    {publications.map((publication: PublicationText, j: number) => (
+                        <Publication
+                            key={j}
+                            year={publication.year}
+                            authors={publication.authors}
+                            title={publication.title}
+                            location={publication.location}
+                            properties={publication.properties}
+                        />
+                    ))}
+                </div>
+            ))}
+        </div>
     )
 }
