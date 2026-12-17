@@ -3,7 +3,7 @@
 export default function Artists() {
     return (
         <div className="vertical" style={{height: "18vh"}}>
-            <div className="horizontal sidescroller">
+            <div id="side-scroller" className="horizontal">
                 <p>A.A.M. Bos </p>
                 <p>Andrew Barber </p>
                 <p>Angela Reading </p>

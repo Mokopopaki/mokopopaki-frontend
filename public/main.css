@@ -15,43 +15,52 @@ body {
     flex-direction: column;
 }
 
-.homeContent {
-    margin-top: 2em;
-    height: 85vh;
-}
-
-.title {
+.text-big {
     font-size: 16px;
-    margin-left: 2em;
 }
 
-.navigator {
+.text-small {
+    font-size: 14px;
+}
+
+.plain-link {
+    color: white !important;
+    text-decoration-line: none;
+}
+
+.plain-input {
+    background-color: black;
+    border: none;
+    color: white;
+}
+
+#navigator {
     text-align: end;
     margin-right: 3em;
     width: 30vw;
-    font-size: 16px;
 }
 
-.subscription {
+#subscription-form {
     margin: 2em;
     width: 100vw;
     display: flex;
     justify-content: end;
 }
 
-.sidescroller {
+#page-label {
+    width: 100vw;
+    left: 90vw;
+    position: fixed;
+    margin-top: 1em;
+}
+
+#side-scroller {
     width: 100vw;
     height: 4vh;
     justify-content: space-between;
 }
 
-.plainLink {
-    color: white !important;
-    text-decoration-line: none;
-}
-
-.plainInput {
-    background-color: black;
-    border: none;
-    color: white;
+#home-container {
+    margin-top: 2em;
+    height: 85vh;
 }

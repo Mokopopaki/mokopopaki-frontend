@@ -1,7 +1,9 @@
 "use client"
 
+import PageLabel from "@/components/PageLabel"
+
 export default function Exhibitions() {
     return(
-        <h2>Exhibitions</h2>
+        <PageLabel />
     )
 }

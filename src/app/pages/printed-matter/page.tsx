@@ -1,7 +1,9 @@
 "use client"
 
+import PageLabel from "@/components/PageLabel"
+
 export default function PrintedMatter() {
     return(
-        <h2>Printed Matter</h2>
+        <PageLabel />
     )
 }

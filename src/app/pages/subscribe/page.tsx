@@ -10,14 +10,15 @@ export default function Subscribe() {
     }
 
     return (
-        <div className="subscription">
+        <div id="subscription-form">
             <form className="vertical" style={{width: "20vw"}} onSubmit={handleSubmit}>
                 <div className="horizontal">
                     <label htmlFor="email">Email:</label>
                     <input 
                         type="email" 
                         name="email" 
-                        className="plainInput" 
+                        className="plain-input"
+                        required
                     />
                 </div>
 
@@ -26,14 +27,15 @@ export default function Subscribe() {
                     <input 
                         type="text" 
                         name="name" 
-                        className="plainInput"
+                        className="plain-input"
+                        required
                     />
                 </div>
 
                 <input 
                     type="submit" 
                     value="Subscribe" 
-                    className="plainInput" 
+                    className="plain-input text-big" 
                     style={{
                         width: "10vw", 
                         cursor: "pointer",
