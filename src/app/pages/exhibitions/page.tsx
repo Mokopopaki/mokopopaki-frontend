@@ -26,23 +26,25 @@ export default function Exhibitions() {
     })
 
     return(
-        <div style={{margin: "2em"}}>
+        <>
             <PageLabel />
-            {exhibitionHistory.map((exhibitions: Array<ExhibtionText>, i: number) => (
-                <div className="vertical text-big" style={{overflowY: "hidden"}} key={i}>
-                    <p style={{marginLeft: "3em"}}>{exhibitions[0].year}</p>
-                    {exhibitions.map((exhibition: ExhibtionText, j: number) => (
-                        <Exhibition 
-                            key={j}
-                            year={exhibition.year}
-                            artists={exhibition.artists}
-                            title={exhibition.title}
-                            gallery={exhibition.gallery}
-                            location={exhibition.location}
-                        />
-                    ))}
-                </div>
-            ))}
-        </div>
+            <div className="overflow-container">
+                {exhibitionHistory.map((exhibitions: Array<ExhibtionText>, i: number) => (
+                    <div className="vertical text-big" key={i}>
+                        <p style={{marginLeft: "3em"}}>{exhibitions[0].year}</p>
+                        {exhibitions.map((exhibition: ExhibtionText, j: number) => (
+                            <Exhibition 
+                                key={j}
+                                year={exhibition.year}
+                                artists={exhibition.artists}
+                                title={exhibition.title}
+                                gallery={exhibition.gallery}
+                                location={exhibition.location}
+                            />
+                        ))}
+                    </div>
+                ))}
+            </div>
+        </>
     )
 }

@@ -42,6 +42,15 @@ body {
     color: white;
 }
 
+.overflow-container {
+    height: 100vh;
+    margin: 2em;
+    overflow-x: hidden !important;
+    overflow-y: scroll !important;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
 #navigator {
     text-align: end;
     margin-right: 3em;
