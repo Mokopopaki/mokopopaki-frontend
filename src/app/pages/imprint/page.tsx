@@ -5,14 +5,14 @@ import PageLabel from "@/components/PageLabel"
 
 export default function Imprint() {
     return(
-        <div>
+        <>
             <PageLabel />
-            <div className="vertical" style={{margin: "1em"}}>
-                <p>Website by Ford Jones</p>
-                <Link href={"https://github.com/ford-jones/"} style={{textDecorationLine: "none", color: "white"}}>
+            <div className="overflow-container text-big" style={{margin: "2em"}}>
+                <p style={{marginTop: "12px", marginBottom: "1px"}}>Website by Ford Jones</p>
+                <Link href={"https://github.com/ford-jones/"} className="plain-link">
                     https://github.com/ford-jones/
                 </Link>
             </div>
-        </div>
+        </>
     )
 }
