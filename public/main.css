@@ -3,6 +3,12 @@
     src: url("/DOTMATRI.TTF");
 }
 
+@keyframes banner-loop {
+    0% {transform: tranlateX(100vw)};
+    100% {transform: translateX(-100vw)}
+    /* 100% {transform: translateX(-100vw)} */
+}
+
 body { 
     color: white;
     background-color: black;
@@ -77,6 +83,9 @@ body {
     width: 100vw;
     height: 5vh;
     justify-content: space-between;
+    transform: translateX(100vw);
+    animation-delay: 15s;
+    animation: banner-loop 30s linear infinite;
 }
 
 #home-container {
