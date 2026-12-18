@@ -1,12 +1,12 @@
 "use client"
-
 import { SubmitEvent } from "react"
+import { redirect } from "next/navigation"
 
 export default function Subscribe() {
 
     function handleSubmit(e: SubmitEvent<HTMLFormElement>) {
         e.preventDefault()
-        console.log("Clicked!")
+        redirect("/")
     }
 
     return (
