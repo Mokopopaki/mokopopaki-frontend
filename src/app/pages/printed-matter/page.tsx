@@ -27,7 +27,7 @@ export default function PrintedMatter() {
         <div className="overflow-container" style={{margin: "2em"}}>
             {publicationHistory.map((publications: Array<PublicationText>, i: number) => (
                 <div className="vertical text-big" key={i}>
-                    <p style={{marginLeft: "3em"}}>{publications[0].year}</p>
+                    <p style={{marginLeft: "3em", marginTop: "5px", marginBottom: "5px"}}>{publications[0].year}</p>
                     {publications.map((publication: PublicationText, j: number) => (
                         <Publication
                             key={j}

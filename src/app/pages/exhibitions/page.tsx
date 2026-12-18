@@ -31,7 +31,7 @@ export default function Exhibitions() {
             <div className="overflow-container">
                 {exhibitionHistory.map((exhibitions: Array<ExhibtionText>, i: number) => (
                     <div className="vertical text-big" key={i}>
-                        <p style={{marginLeft: "3em"}}>{exhibitions[0].year}</p>
+                        <p style={{marginLeft: "3em", marginTop: "5px", marginBottom: "5px"}}>{exhibitions[0].year}</p>
                         {exhibitions.map((exhibition: ExhibtionText, j: number) => (
                             <Exhibition 
                                 key={j}
@@ -44,6 +44,30 @@ export default function Exhibitions() {
                         ))}
                     </div>
                 ))}
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
+                <p className="text-big">overflow</p>
             </div>
         </>
     )

@@ -49,6 +49,7 @@ body {
     overflow-y: scroll !important;
     scrollbar-width: none;
     -ms-overflow-style: none;
+    padding-top: 1em;
 }
 
 #navigator {
@@ -74,7 +75,7 @@ body {
 
 #side-scroller {
     width: 100vw;
-    height: 4vh;
+    height: 5vh;
     justify-content: space-between;
 }
 
