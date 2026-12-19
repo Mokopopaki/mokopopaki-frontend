@@ -28,7 +28,7 @@ export default function Exhibitions() {
     return(
         <>
             <PageLabel />
-            <div className="overflow-container">
+            <div className="container">
                 {exhibitionHistory.map((exhibitions: Array<ExhibtionText>, i: number) => (
                     <div className="vertical text-big" key={i}>
                         <p style={{marginLeft: "3em", marginTop: "5px", marginBottom: "5px"}}>{exhibitions[0].year}</p>

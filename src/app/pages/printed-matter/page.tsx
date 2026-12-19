@@ -26,7 +26,7 @@ export default function PrintedMatter() {
         <>
         <PageLabel />
         <div className="horizontal" style={{width: "100vw", justifyContent: "space-between"}}>
-            <div className="overflow-container">
+            <div className="container">
                 {publicationHistory.map((publications: Array<PublicationText>, i: number) => (
                     <div className="vertical text-big" key={i}>
                         <p style={{marginLeft: "3em", marginTop: "5px", marginBottom: "5px"}}>{publications[0].year}</p>

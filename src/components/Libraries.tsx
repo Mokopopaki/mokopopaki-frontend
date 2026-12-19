@@ -3,7 +3,7 @@
 // Might need to come back to this in future but this is how it was in the design
 export default function Libraries() {
     return (
-            <div className="vertical text-small overflow-container" style={{textAlign: "right", margin: "3em"}}>
+            <div className="vertical text-small overflow-container" style={{textAlign: "right", margin: "3.5em"}}>
                 <div>
                     <p className="text-packed">ISSN 2537-8783</p>
                 </div>

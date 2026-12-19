@@ -6,7 +6,6 @@
 @keyframes banner-loop {
     0% {transform: tranlateX(100vw)};
     100% {transform: translateX(-100vw)}
-    /* 100% {transform: translateX(-100vw)} */
 }
 
 @keyframes arrow-flash {
@@ -57,7 +56,7 @@ body {
     color: white;
 }
 
-.overflow-container {
+.container {
     height: 95vh;
     margin: 2em;
     margin-top: 0px;
@@ -65,7 +64,6 @@ body {
     overflow-y: scroll !important;
     scrollbar-width: none;
     -ms-overflow-style: none;
-    /* padding-top: 1em; */
 }
 
 #navigator {
@@ -82,7 +80,7 @@ body {
 }
 
 #page-label {
-    height: 5px;
+    height: 16px;
     justify-content: flex-end;
     margin-top: 1em;
     margin-right: 3em;
@@ -98,7 +96,8 @@ body {
     animation: banner-loop 30s linear infinite;
 }
 
-#flashing-arrows {
+#arrows {
+    margin: 0px;
     animation: arrow-flash 2s step-start infinite;
 }
 

@@ -7,7 +7,7 @@ export default function Imprint() {
     return(
         <>
             <PageLabel />
-            <div className="overflow-container text-big">
+            <div className="container text-big">
                 <p style={{marginBottom: "1px"}}>Website by Ford Jones</p>
                 <Link href={"https://github.com/ford-jones/"} className="plain-link">
                     https://github.com/ford-jones/
