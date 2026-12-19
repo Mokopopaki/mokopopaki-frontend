@@ -18,7 +18,7 @@ export default function Artists() {
                 <p>Yllwbro</p>
             </div>
             <div>
-                <p style={{margin: "0px"}}>{"<< << <<"}</p>
+                <p id="flashing-arrows" style={{margin: "0px"}}>{"<< << <<"}</p>
             </div>
         </div>
     )
