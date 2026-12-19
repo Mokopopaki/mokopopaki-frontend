@@ -37,6 +37,11 @@ body {
     font-family: "Dotmatrix";
 }
 
+.text-packed {
+    margin-top: 1px;
+    margin-bottom: 1px;
+}
+
 .plain-link {
     color: white !important;
     text-decoration-line: none;
@@ -49,13 +54,14 @@ body {
 }
 
 .overflow-container {
-    height: 100vh;
+    height: 95vh;
     margin: 2em;
+    margin-top: 0px;
     overflow-x: hidden !important;
     overflow-y: scroll !important;
     scrollbar-width: none;
     -ms-overflow-style: none;
-    padding-top: 1em;
+    /* padding-top: 1em; */
 }
 
 #navigator {
@@ -72,10 +78,14 @@ body {
 }
 
 #page-label {
-    width: 100vw;
-    left: 90vw;
-    position: fixed;
+    /* width: 100vw; */
+    /* left: 90vw; */
+    /* width: 98vw; */
+    height: 5px;
+    /* position: fixed; */
+    justify-content: flex-end;
     margin-top: 1em;
+    margin-right: 3em;
     text-transform: capitalize;
 }
 
