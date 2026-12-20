@@ -3,9 +3,38 @@
     src: url("/DOTMATRI.TTF");
 }
 
-@keyframes banner-loop {
-    0% {transform: tranlateX(100vw)};
-    100% {transform: translateX(-100vw)}
+/* smaller screens */
+@media only screen and (max-width: 1250px) {
+    @keyframes banner-loop {
+        0% {transform: tranlateX(300vw)};
+        100% {transform: translateX(-300vw)}
+    }
+
+    #side-scroller {
+        width: 300vw;
+        height: 5vh;
+        justify-content: space-between;
+        transform: translateX(100vw);
+        animation-delay: 15s;
+        animation: banner-loop 30s linear infinite;
+    }
+}
+
+/* larger screens */
+@media only screen and (min-width: 1250px) {
+    @keyframes banner-loop {
+        0% {transform: tranlateX(100vw)};
+        100% {transform: translateX(-100vw)}
+    }
+
+    #side-scroller {
+        width: 100vw;
+        height: 5vh;
+        justify-content: space-between;
+        transform: translateX(100vw);
+        animation-delay: 15s;
+        animation: banner-loop 30s linear infinite;
+    }
 }
 
 @keyframes arrow-flash {
@@ -85,15 +114,6 @@ body {
     margin-top: 1em;
     margin-right: 3em;
     text-transform: capitalize;
-}
-
-#side-scroller {
-    width: 100vw;
-    height: 5vh;
-    justify-content: space-between;
-    transform: translateX(100vw);
-    animation-delay: 15s;
-    animation: banner-loop 30s linear infinite;
 }
 
 #arrows {

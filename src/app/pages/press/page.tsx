@@ -1,6 +1,6 @@
 "use client"
-
 import PageLabel from "@/components/PageLabel"
+// import { PortableText } from "@portabletext/react"
 
 export default function Press() {
     return (
