@@ -5,10 +5,10 @@ import PageLabel from "@/components/PageLabel"
 import Libraries from "@/components/Libraries"
 
 const dummyData: Array<PublicationText> = [
-    {year: "2019", authors: "Heather McPherson et al", title: "This Joyous Chaotic Place: He Waiata Tangi-a-Tahu", location: "Auckland: Mokopopaki & Spiral", properties: "84 pages: colour illustrations: 21cm"},
-    {year: "2018", authors: "Roman Mitch", title: "Girls! Hit Your Hallelijah", location: "Auckland: Mokopopaki", properties: "18 pages: illustrations: 21cm"},
-    {year: "2018", authors: "Ursula Christel", title: "Mother Love: He Oha na Te Whaea", location: "Auckland: Mokopopaki", properties: "14 pages: illustrations: 21cm"},
-    {year: "2017", authors: "John Hodgson", title: "Kirikopuni", location: "Auckland: Mokopopaki", properties: "10 pages: illustrations: 21cm"}
+    {year: "2019", authors: "Heather McPherson et al", title: "This Joyous Chaotic Place: He Waiata Tangi-a-Tahu", city: "Auckland", publisher: "Mokopopaki & Spiral", properties: "84 pages: colour illustrations: 21cm"},
+    {year: "2018", authors: "Roman Mitch", title: "Girls! Hit Your Hallelijah", city: "Auckland", publisher: "Mokopopaki", properties: "18 pages: illustrations: 21cm"},
+    {year: "2018", authors: "Ursula Christel", title: "Mother Love: He Oha na Te Whaea", city: "Auckland", publisher: "Mokopopaki", properties: "14 pages: illustrations: 21cm"},
+    {year: "2017", authors: "John Hodgson", title: "Kirikopuni", city: "Auckland", publisher: "Mokopopaki", properties: "10 pages: illustrations: 21cm"}
 ]
 
 export default function PrintedMatter() {
@@ -36,7 +36,8 @@ export default function PrintedMatter() {
                                 year={publication.year}
                                 authors={publication.authors}
                                 title={publication.title}
-                                location={publication.location}
+                                city={publication.city}
+                                publisher={publication.publisher}
                                 properties={publication.properties}
                             />
                         ))}

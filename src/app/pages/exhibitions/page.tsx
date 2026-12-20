@@ -4,14 +4,14 @@ import Exhibition, {ExhibtionText} from "@/components/Exhibition"
 import PageLabel from "@/components/PageLabel"
 
 const dummyData: Array<ExhibtionText> = [
-    {year: "2026", artists: "Multiple Artists", title: "Soft Sculpture", gallery: "William Austin", location: "Wellington"},
-    {year: "2026", artists: "Te Maari", title: "Private View", gallery: "Toi Tauranga Art Gallery", location: "Tauranga"},
-    {year: "2026", artists: "Multiple Artists", title: "Flush", gallery: "40 Anzac Ave", location: "Auckland"},
-    {year: "2025", artists: "Dr P, Shiraz Sadikeen, Te Maari", title: "Artisan Chocolates", gallery: "In collaboration with Treadler", location: "Auckland"},
-    {year: "2025", artists: "Jane Zusters", title: "Matters Arising", gallery: "In collaboration with Envy", location: "Wellington"},
-    {year: "2025", artists: "Multiple Artists", title: "A la Torea Pango", gallery: "In collaboration with Laree Payne Gallery", location: "Hamilton"},
-    {year: "2024", artists: "Te Maari", title: "Epicenter (E)", gallery: "In collaboration with Laree Payne Gallery", location: "Hamilton"},
-    {year: "2024", artists: "Yllwbro, A.A.M. Bos, Dr P, Te Maari", title: "Hongerwinter", gallery: "In collaboration with Envy", location: "Wellington"}
+    {year: "2026", artists: "Multiple Artists", title: "Soft Sculpture", gallery: "William Austin", city: "Wellington"},
+    {year: "2026", artists: "Te Maari", title: "Private View", gallery: "Toi Tauranga Art Gallery", city: "Tauranga"},
+    {year: "2026", artists: "Multiple Artists", title: "Flush", gallery: "40 Anzac Ave", city: "Auckland"},
+    {year: "2025", artists: "Dr P, Shiraz Sadikeen, Te Maari", title: "Artisan Chocolates", gallery: "In collaboration with Treadler", city: "Auckland"},
+    {year: "2025", artists: "Jane Zusters", title: "Matters Arising", gallery: "In collaboration with Envy", city: "Wellington"},
+    {year: "2025", artists: "Multiple Artists", title: "A la Torea Pango", gallery: "In collaboration with Laree Payne Gallery", city: "Hamilton"},
+    {year: "2024", artists: "Te Maari", title: "Epicenter (E)", gallery: "In collaboration with Laree Payne Gallery", city: "Hamilton"},
+    {year: "2024", artists: "Yllwbro, A.A.M. Bos, Dr P, Te Maari", title: "Hongerwinter", gallery: "In collaboration with Envy", city: "Wellington"}
 ]
 
 export default function Exhibitions() {
@@ -38,8 +38,8 @@ export default function Exhibitions() {
                                 year={exhibition.year}
                                 artists={exhibition.artists}
                                 title={exhibition.title}
+                                city={exhibition.city}
                                 gallery={exhibition.gallery}
-                                location={exhibition.location}
                             />
                         ))}
                     </div>

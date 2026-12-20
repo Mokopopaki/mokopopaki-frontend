@@ -14,18 +14,26 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "database": "sanity dev"
   },
   "dependencies": {
+    "@mailchimp/mailchimp_marketing": "^3.0.80",
     "@portabletext/react": "^8.0.1",
-    "next": "^16.4.6",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "next": "^16.4.6"
   },
   "devDependencies": {
     "@types/node": "^24",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "typescript": "~7.0.2"
+  },
+  "overrides": {
+    "smol-toml": "^1.8.1",
+    "js-yaml": "^3.15.2",
+    "adm-zip": "^0.6.1",
+    "tar": "^8.0.2"
   }
 }
