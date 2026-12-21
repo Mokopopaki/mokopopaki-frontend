@@ -6,7 +6,7 @@ import NavBar from "@/components/NavBar"
 export default function Home() {  
   return (
     <div className="vertical">
-        <div id="home-container" className="horizontal">
+        <div id="home-container">
             <div style={{width: "70vw"}}>
               <p className="text-big" style={{marginLeft: "2em"}}>Mokopopaki</p>
             </div>

@@ -3,11 +3,22 @@
     src: url("/DOTMATRI.TTF");
 }
 
+@keyframes arrow-flash {
+    50% {color: black};
+}
+
 /* smaller screens */
-@media only screen and (max-width: 1250px) {
+@media only screen and (max-width: 1000px) {
     @keyframes banner-loop {
         0% {transform: tranlateX(300vw)};
         100% {transform: translateX(-300vw)}
+    }
+
+    #home-container {
+        margin-top: 2em;
+        height: 85vh;
+        display: flex;
+        flex-direction: column;
     }
 
     #side-scroller {
@@ -18,13 +29,31 @@
         animation-delay: 15s;
         animation: banner-loop 30s linear infinite;
     }
+
+    #navigator {
+        width: 100vw;
+    }
+
+    #links {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        column-gap: 1em;
+    }
 }
 
 /* larger screens */
-@media only screen and (min-width: 1250px) {
+@media only screen and (min-width: 1000px) {
     @keyframes banner-loop {
         0% {transform: tranlateX(100vw)};
         100% {transform: translateX(-100vw)}
+    }
+
+    #home-container {
+        margin-top: 2em;
+        height: 85vh;
+        display: flex;
+        flex-direction: row;
     }
 
     #side-scroller {
@@ -35,16 +64,23 @@
         animation-delay: 15s;
         animation: banner-loop 30s linear infinite;
     }
-}
 
-@keyframes arrow-flash {
-    50% {color: black};
+    #navigator {
+        text-align: end;
+        margin-right: 3em;
+        width: 30vw;
+    }
+
+    #links {
+        display: flex;
+        flex-direction: column;
+    }
 }
 
 body { 
     color: white;
     background-color: black;
-    height: 100vh;
+    height: 100vh !important;
     width: 100vw;
     overflow: hidden;
 }
@@ -95,12 +131,6 @@ body {
     -ms-overflow-style: none;
 }
 
-#navigator {
-    text-align: end;
-    margin-right: 3em;
-    width: 30vw;
-}
-
 #subscription-form {
     margin: 2em;
     width: 100vw;
@@ -119,9 +149,4 @@ body {
 #arrows {
     margin: 0px;
     animation: arrow-flash 2s step-start infinite;
-}
-
-#home-container {
-    margin-top: 2em;
-    height: 85vh;
 }

@@ -4,7 +4,7 @@ import Link from "next/link"
 export default function NavBar() {
     return (
         <div id="navigator" className="vertical text-big">
-            <div>
+            <div id="links">
                 <Link href={"https://www.contemporaryartlibrary.org/venue/mokopopaki-10539"} className="plain-link">
                     <p>Archive</p>
                 </Link>
