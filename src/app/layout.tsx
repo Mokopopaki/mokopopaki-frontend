@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import DataProvider from "@/components/Provider"
 
 import '../../public/main.css'
 
@@ -16,12 +17,11 @@ export default async function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" />
-        <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"></link> */}
       </head>
       <body>
+        <DataProvider>
           {children}
+        </DataProvider>
       </body>
     </html>
   )
