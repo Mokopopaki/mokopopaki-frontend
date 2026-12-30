@@ -54,6 +54,7 @@
         height: 85vh;
         display: flex;
         flex-direction: row;
+        column-gap: 25em;
     }
 
     #side-scroller {
@@ -68,7 +69,8 @@
     #navigator {
         text-align: end;
         margin-right: 3em;
-        width: 30vw;
+        width: 10em;
+        row-gap: 3em;
     }
 
     #links {
@@ -145,6 +147,7 @@ body {
     margin-top: 1em;
     margin-right: 3em;
     text-transform: capitalize;
+    column-gap: 10px;
 }
 
 #arrows {

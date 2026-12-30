@@ -30,7 +30,7 @@ export default function NavBar() {
                     <p>William Austin</p>
                 </Link>
             </div>
-            <Link href={"/pages/imprint"} className="plain-link text-small" style={{marginTop: "3vh"}}>
+            <Link href={"/pages/imprint"} className="plain-link text-small">
               <p>Imprint</p>
             </Link>
         </div>
