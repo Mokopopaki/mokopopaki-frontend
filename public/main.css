@@ -1,6 +1,8 @@
 @font-face {
     font-family: "Dotmatrix";
-    src: url("/DOTMATRI.TTF");
+    src: url("/dotmatri-webfont.woff2") format(woff2), 
+         url("/dotmatri-webfont.woff") format(woff), 
+         url("/DOTMATRI.TTF") format(ttf);
 }
 
 @keyframes arrow-flash {
@@ -129,6 +131,7 @@ body {
 .plain-input {
     background-color: black;
     border: none;
+    outline: 0px;
     color: white;
 }
 
