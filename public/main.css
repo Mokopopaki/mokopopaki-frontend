@@ -16,6 +16,15 @@
         100% {transform: translateX(-300vw)}
     }
 
+    html {
+        height: 100vh;
+        overflow-y: hidden !important;
+    }
+    
+    body {
+        padding-top: 10px;
+    }
+
     .navigator-link {
         margin-bottom: 5px;
         margin-top: 1px;
