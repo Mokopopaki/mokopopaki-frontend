@@ -1,10 +1,10 @@
 import { defineField, defineType } from "sanity"
 
-const baseFields = [
+const baseContent = [
     defineField({
         title: "Title",
         name: "title",
-        type: "string",
+        type: "string"
     }),
     defineField({
         title: "Year",
@@ -12,9 +12,15 @@ const baseFields = [
         type: "number"
     }),
     defineField({
-        title: "City",
-        name: "city",
-        type: "string"
+        title: "Body",
+        name: "body",
+        type: "array",
+        of: [{type: "block"}]
+    }),
+    defineField({
+        title: "Link",
+        name: "link",
+        type: "url"
     })
 ]
 
@@ -22,55 +28,19 @@ export const pressType = defineType({
     title: "Press",
     name: "press",
     type: "document",
-    fields: [
-        defineField({
-            title: "Press Update",
-            name: "press_update",
-            type: "array",
-            of: [{type: "block"}]
-        })
-    ],
+    fields: baseContent
 })
 
 export const exhibitionType = defineType({
     title: "Exhibitions",
     name: "exhibition",
     type: "document",
-    fields: [
-        ...baseFields,
-        defineField({
-            title: "Artist(s)",
-            name: "artists",
-            type: "string",
-        }),
-        defineField({
-            title: "Gallery",
-            name: "gallery",
-            type: "string"
-        })
-    ]
+    fields: baseContent
 })
 
 export const publicationType = defineType({
     title: "Printed Matter",
     name: "printed-matter",
     type: "document",
-    fields: [
-        ...baseFields,
-        defineField({
-            title: "Author(s)",
-            name: "authors",
-            type: "string"
-        }),
-        defineField({
-            title: "Publisher",
-            name: "publisher",
-            type: "string"
-        }),
-        defineField({
-            title: "Properties",
-            name: "properties",
-            type: "string"
-        })
-    ]
+    fields: baseContent
 })

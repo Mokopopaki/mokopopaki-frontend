@@ -1,6 +1,8 @@
 @font-face {
     font-family: "Dotmatrix";
-    src: url("/DOTMATRI.TTF");
+    src: url("/dotmatri-webfont.woff2") format(woff2), 
+         url("/dotmatri-webfont.woff") format(woff), 
+         url("/DOTMATRI.TTF") format(ttf);
 }
 
 @keyframes arrow-flash {
@@ -12,6 +14,20 @@
     @keyframes banner-loop {
         0% {transform: tranlateX(300vw)};
         100% {transform: translateX(-300vw)}
+    }
+
+    html {
+        height: 100vh;
+        overflow-y: hidden !important;
+    }
+    
+    body {
+        padding-top: 10px;
+    }
+
+    .navigator-link {
+        margin-bottom: 5px;
+        margin-top: 1px;
     }
 
     #home-container {
@@ -31,10 +47,10 @@
     }
 
     #navigator {
-        width: 100vw;
+        width: 95vw;
     }
 
-    #links {
+    #external-links {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
@@ -49,11 +65,16 @@
         100% {transform: translateX(-100vw)}
     }
 
+    .navigator-link {
+        margin-bottom: 5px;
+    }
+
     #home-container {
         margin-top: 2em;
         height: 85vh;
         display: flex;
         flex-direction: row;
+        column-gap: 25em;
     }
 
     #side-scroller {
@@ -61,20 +82,21 @@
         height: 5vh;
         justify-content: space-between;
         transform: translateX(100vw);
-        animation-delay: 15s;
-        animation: banner-loop 30s linear infinite;
+        animation-delay: 30s;
+        animation: banner-loop 60s linear infinite;
     }
 
     #navigator {
         text-align: end;
         margin-right: 3em;
-        width: 30vw;
+        width: 10em;
+        row-gap: 3em;
     }
 
-    #links {
+    #external-links {
         display: flex;
         flex-direction: column;
-    }
+    }    
 }
 
 body { 
@@ -83,6 +105,12 @@ body {
     height: 100vh !important;
     width: 100vw;
     overflow: hidden;
+}
+
+/*Line spacing for sanity portabletext */
+br {
+    margin-top: 6px;
+    margin-bottom: 6px;
 }
 
 .horizontal {
@@ -107,7 +135,7 @@ body {
 
 .text-packed {
     margin-top: 1px;
-    margin-bottom: 1px;
+    margin-bottom: 4px;
 }
 
 .plain-link {
@@ -118,12 +146,14 @@ body {
 .plain-input {
     background-color: black;
     border: none;
+    outline: 0px;
     color: white;
 }
 
 .container {
     height: 95vh;
     margin: 2em;
+    width: 49vw;
     margin-top: 0px;
     overflow-x: hidden !important;
     overflow-y: scroll !important;
@@ -144,6 +174,7 @@ body {
     margin-top: 1em;
     margin-right: 3em;
     text-transform: capitalize;
+    column-gap: 10px;
 }
 
 #arrows {

@@ -1,13 +1,13 @@
 "use client"
-import { initClient, getExhibitions, getPublications, PressText, getLatestPress } from "@/utils/dbClient"
 import { createContext, useState, useMemo } from "react"
-import { ExhibtionText } from "./Exhibition"
-import { PublicationText } from "./Publication"
+
+import { initClient, getExhibitions, getPublications, getPress } from "@/utils/dbClient"
+import { MokopopakiContent } from "./PublishedContent"
 
 export type SiteData = {
-    exhibitions: Array<ExhibtionText>,
-    publications: Array<PublicationText>,
-    press: PressText
+    exhibitions: Array<MokopopakiContent>,
+    publications: Array<MokopopakiContent>,
+    press: Array<MokopopakiContent>
 }
 
 export const DataContext = createContext({})
@@ -26,9 +26,9 @@ export default function DataProvider({children}: Readonly<{children: React.React
     }
 
     useMemo(async () => {
-        const exhibitions = await getExhibitions(client) as Array<ExhibtionText>
-        const publications = await getPublications(client) as Array<PublicationText>
-        const press = await getLatestPress(client) as PressText
+        const exhibitions = await getExhibitions(client) as Array<MokopopakiContent>
+        const publications = await getPublications(client) as Array<MokopopakiContent>
+        const press = await getPress(client) as Array<MokopopakiContent>
 
         setData({exhibitions, publications, press})
     }, [])
