@@ -3,12 +3,8 @@ import {
     SanityClient, 
     type ClientConfig
 } from "@sanity/client"
-import { TypedObject } from "sanity"
 
-import { ExhibtionText } from "@/components/Exhibition"
-import { PublicationText } from "@/components/Publication"
-
-export type PressText = TypedObject | Array<TypedObject>
+import { MokopopakiContent } from "@/components/PublishedContent"
 
 export const initClient = (): SanityClient | void => {
     try {
@@ -33,12 +29,12 @@ export const initClient = (): SanityClient | void => {
     }
 }
 
-export async function getExhibitions(client: SanityClient): Promise<Array<ExhibtionText> | void> {
-    const FILM_QUERY = `*[_type == "exhibition"]`
+export async function getExhibitions(client: SanityClient): Promise<Array<MokopopakiContent> | void> {
+    const QUERY = `*[_type == "exhibition"]`
     try {
         const response = await client.fetch(
-          FILM_QUERY
-        ) as Array<ExhibtionText>
+          QUERY
+        ) as Array<MokopopakiContent>
         
         return response
 
@@ -52,12 +48,12 @@ export async function getExhibitions(client: SanityClient): Promise<Array<Exhibt
     }
 }
 
-export async function getPublications(client: SanityClient): Promise<Array<PublicationText> | void> {
-    const FILM_QUERY = `*[_type == "printed-matter"]`
+export async function getPublications(client: SanityClient): Promise<Array<MokopopakiContent> | void> {
+    const QUERY = `*[_type == "printed-matter"]`
     try {
         const response = await client.fetch(
-          FILM_QUERY
-        ) as Array<PublicationText>
+          QUERY
+        ) as Array<MokopopakiContent>
         
         return response
 
@@ -71,14 +67,14 @@ export async function getPublications(client: SanityClient): Promise<Array<Publi
     }
 }
 
-export async function getLatestPress(client: SanityClient): Promise<PressText | void> {
-    const FILM_QUERY = `*[_type == "press"]`
+export async function getPress(client: SanityClient): Promise<Array<MokopopakiContent> | void> {
+    const QUERY = `*[_type == "press"]`
     try {
         const response = await client.fetch(
-          FILM_QUERY
-        ) as Array<PressText>
+          QUERY
+        ) as Array<MokopopakiContent>
         
-        return response[0]
+        return response
 
     } catch (error: unknown) {
         const e = !(error instanceof Error)

@@ -98,6 +98,12 @@ body {
     overflow: hidden;
 }
 
+/*Line spacing for sanity portabletext */
+br {
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
 .horizontal {
     display: flex;
     flex-direction: row;
