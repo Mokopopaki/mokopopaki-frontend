@@ -14,6 +14,11 @@
         100% {transform: translateX(-300vw)}
     }
 
+    .navigator-link {
+        margin-bottom: 5px;
+        margin-top: 1px;
+    }
+
     #home-container {
         margin-top: 2em;
         height: 85vh;
@@ -31,10 +36,10 @@
     }
 
     #navigator {
-        width: 100vw;
+        width: 95vw;
     }
 
-    #links {
+    #external-links {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
@@ -47,6 +52,10 @@
     @keyframes banner-loop {
         0% {transform: tranlateX(100vw)};
         100% {transform: translateX(-100vw)}
+    }
+
+    .navigator-link {
+        margin-bottom: 5px;
     }
 
     #home-container {
@@ -73,10 +82,10 @@
         row-gap: 3em;
     }
 
-    #links {
+    #external-links {
         display: flex;
         flex-direction: column;
-    }
+    }    
 }
 
 body { 
