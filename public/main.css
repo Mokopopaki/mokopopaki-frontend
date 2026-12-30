@@ -61,8 +61,8 @@
         height: 5vh;
         justify-content: space-between;
         transform: translateX(100vw);
-        animation-delay: 15s;
-        animation: banner-loop 30s linear infinite;
+        animation-delay: 30s;
+        animation: banner-loop 60s linear infinite;
     }
 
     #navigator {
@@ -107,7 +107,7 @@ body {
 
 .text-packed {
     margin-top: 1px;
-    margin-bottom: 1px;
+    margin-bottom: 4px;
 }
 
 .plain-link {
@@ -124,6 +124,7 @@ body {
 .container {
     height: 95vh;
     margin: 2em;
+    width: 49vw;
     margin-top: 0px;
     overflow-x: hidden !important;
     overflow-y: scroll !important;
